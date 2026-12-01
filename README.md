@@ -110,7 +110,7 @@ raza@kali:~$ cat profile.txt
 
 <p align="center">
   <a href="https://github.com/Alliiiiii/soar-workflow-automation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alliiiiii&repo=soar-workflow-automation&theme=tokyonight&hide_border=true&border_color=00FF9C" />
+    <img src="./assets/soar-flagship.png" width="95%" alt="SOAR Workflow Automation" />
   </a>
 </p>
 
